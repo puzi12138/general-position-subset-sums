@@ -5,20 +5,20 @@
 对阿贝尔群中的有限集合 $`A`$，记
 
 ```math
-\operatorname{FS}(A)=\left\{\sum_{a\in I}a:I\subseteq A\right\},
+\mathrm{FS}(A)=\left\{\sum_{a\in I}a:I\subseteq A\right\},
 \qquad
 \Sigma_j(A)=\left\{\sum_{a\in I}a:I\subseteq A,\ |I|=j\right\}.
 ```
 
-两个集合均按不同的和值计数，$`\operatorname{FS}(A)`$ 包含空集的和。
+两个集合均按不同的和值计数，$`\mathrm{FS}(A)`$ 包含空集的和。
 
 **定理。** 存在正的绝对常数 $`c`$，使得对任意 $`n\ge3`$，只要 $`n`$ 元集合 $`A\subset\mathbb R^3`$ 的任意三个不同元素线性无关，就有
 
 ```math
-|\operatorname{FS}(A)|\ge c n^5.
+|\mathrm{FS}(A)|\ge c n^5.
 ```
 
-下文给出满足 $`|\operatorname{FS}(A)|=O(n^5)`$ 的显式构造。令 $`f_3(n,2)`$ 为满足「每个真线性子空间至多包含两个元素」的 $`\mathbb R^3`$ 中 $`n`$ 元集合的 $`|\operatorname{FS}(A)|`$ 最小值。当 $`n\ge3`$ 时，这一条件等价于定理的假设。因此 $`f_3(n,2)=\Theta(n^5)`$，解决了 Carpenter、Defant 和 Kravitz 的猜想 5.1。他们的定理 1.3 给出 $`\Omega(n^4)`$ 下界，第 5.3 节记录了 $`O(n^5)`$ 上界构造。[Carpenter–Defant–Kravitz，《Sets with few subset sums》，定理 1.3 与第 5.3 节](https://arxiv.org/html/2605.05498v2#S5.SS3)
+下文给出满足 $`|\mathrm{FS}(A)|=O(n^5)`$ 的显式构造。令 $`f_3(n,2)`$ 为满足「每个真线性子空间至多包含两个元素」的 $`\mathbb R^3`$ 中 $`n`$ 元集合的 $`|\mathrm{FS}(A)|`$ 最小值。当 $`n\ge3`$ 时，这一条件等价于定理的假设。因此 $`f_3(n,2)=\Theta(n^5)`$，解决了 Carpenter、Defant 和 Kravitz 的猜想 5.1。他们的定理 1.3 给出 $`\Omega(n^4)`$ 下界，第 5.3 节记录了 $`O(n^5)`$ 上界构造。[Carpenter–Defant–Kravitz，《Sets with few subset sums》，定理 1.3 与第 5.3 节](https://arxiv.org/html/2605.05498v2#S5.SS3)
 
 证明用到普通迭代和集的长程逆定理。对有限集合 $`X`$，记
 
@@ -110,7 +110,7 @@ d_S(x)=|(S+x)\setminus S|=\tfrac12|(S+x)\triangle S|.
 0<c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
 ```
 
-其中 $`b`$ 来自引理 2。对 $`n`$ 作强归纳。当 $`3\le n<200`$ 时，空和给出 $`|\operatorname{FS}(A)|\ge1\ge cn^5`$。
+其中 $`b`$ 来自引理 2。对 $`n`$ 作强归纳。当 $`3\le n<200`$ 时，空和给出 $`|\mathrm{FS}(A)|\ge1\ge cn^5`$。
 
 设 $`n\ge200`$，置
 
@@ -119,12 +119,12 @@ h=\lfloor n/2\rfloor,\quad t=\lfloor n/4\rfloor,\quad
 k=\lfloor n/100\rfloor,\quad\eta=40/n.
 ```
 
-任取 $`h`$ 个元素组成 $`B`$，并令 $`S=\operatorname{FS}(B)`$。只要添加的元素少于 $`t`$ 个，且存在未使用的 $`a\in A\setminus B`$ 满足 $`d_S(a)>\eta|S|`$，就把 $`a`$ 加入 $`B`$，同时将 $`S`$ 更新为 $`S\cup(S+a)=\operatorname{FS}(B\cup\{a\})`$。
+任取 $`h`$ 个元素组成 $`B`$，并令 $`S=\mathrm{FS}(B)`$。只要添加的元素少于 $`t`$ 个，且存在未使用的 $`a\in A\setminus B`$ 满足 $`d_S(a)>\eta|S|`$，就把 $`a`$ 加入 $`B`$，同时将 $`S`$ 更新为 $`S\cup(S+a)=\mathrm{FS}(B\cup\{a\})`$。
 
 若添加满 $`t`$ 个元素，由归纳假设，
 
 ```math
-|\operatorname{FS}(A)|\ge (1+40/n)^t c h^5\ge cn^5.
+|\mathrm{FS}(A)|\ge (1+40/n)^t c h^5\ge cn^5.
 ```
 
 最后一步使用 $`h\ge n/3`$、$`t\ge n/5`$ 和 $`n\ge200`$ 时的 $`\log(1+40/n)\ge100/(3n)`$。相应乘数至少为 $`e^{20/3}/3^5>1`$。
@@ -132,7 +132,7 @@ k=\lfloor n/100\rfloor,\quad\eta=40/n.
 若提前停止，令 $`E=A\setminus B`$、$`m=|E|`$、$`X=E\cup\{0\}`$。此时 $`m\ge n/4`$，对全部 $`x\in X`$ 有 $`d_S(x)\le\eta|S|`$，并且 $`k\eta\le2/5`$。还满足 $`2\le k\le m`$ 和 $`k\ge n/200`$。结合引理 2、引理 3 与 $`k^4m\le k^3m^2`$，得到
 
 ```math
-|\operatorname{FS}(A)|\ge |S|
+|\mathrm{FS}(A)|\ge |S|
 \ge\frac35 b k^4m
 \ge\frac{3b}{20\cdot200^4}n^5\ge cn^5.
 ```
@@ -166,8 +166,8 @@ A_n=\{(x,r_x,1):0\le x<n\},
 
 ```math
 |\Sigma_j(P_n)|=O(n^4),\qquad
-|\operatorname{FS}(P_n)|=O(n^4),\qquad
-|\operatorname{FS}(A_n)|=O(n^5).
+|\mathrm{FS}(P_n)|=O(n^4),\qquad
+|\mathrm{FS}(A_n)|=O(n^5).
 ```
 
 结合下界，同一构造在每个固定比例的中央层达到 $`\Theta_\alpha(n^4)`$，在平面全部子集和上达到 $`\Theta(n^4)`$，在提升后的全部子集和上达到 $`\Theta(n^5)`$。最优常数和极值构型尚未确定。

@@ -5,20 +5,20 @@
 For a finite set $`A`$ in an abelian group, write
 
 ```math
-\operatorname{FS}(A)=\left\{\sum_{a\in I}a:I\subseteq A\right\},
+\mathrm{FS}(A)=\left\{\sum_{a\in I}a:I\subseteq A\right\},
 \qquad
 \Sigma_j(A)=\left\{\sum_{a\in I}a:I\subseteq A,\ |I|=j\right\}.
 ```
 
-Both sets count distinct sums. The empty sum is included in $`\operatorname{FS}(A)`$.
+Both sets count distinct sums. The empty sum is included in $`\mathrm{FS}(A)`$.
 
 **Theorem.** There is an absolute constant $`c>0`$ such that, for every $`n\ge3`$ and every $`n`$-element set $`A\subset\mathbb R^3`$ whose every three distinct elements are linearly independent,
 
 ```math
-|\operatorname{FS}(A)|\ge c n^5.
+|\mathrm{FS}(A)|\ge c n^5.
 ```
 
-An explicit construction below gives $`|\operatorname{FS}(A)|=O(n^5)`$. Let $`f_3(n,2)`$ be the minimum of $`|\operatorname{FS}(A)|`$ over $`n`$-element subsets of $`\mathbb R^3`$ with at most two elements in each proper linear subspace. For $`n\ge3`$ this condition is equivalent to the hypothesis of the theorem. Hence $`f_3(n,2)=\Theta(n^5)`$, establishing Conjecture 5.1 of Carpenter, Defant and Kravitz. Their Theorem 1.3 gives an $`\Omega(n^4)`$ lower bound, and Section 5.3 records an $`O(n^5)`$ construction. [Carpenter–Defant–Kravitz, *Sets with few subset sums*, Theorem 1.3 and Section 5.3](https://arxiv.org/html/2605.05498v2#S5.SS3)
+An explicit construction below gives $`|\mathrm{FS}(A)|=O(n^5)`$. Let $`f_3(n,2)`$ be the minimum of $`|\mathrm{FS}(A)|`$ over $`n`$-element subsets of $`\mathbb R^3`$ with at most two elements in each proper linear subspace. For $`n\ge3`$ this condition is equivalent to the hypothesis of the theorem. Hence $`f_3(n,2)=\Theta(n^5)`$, establishing Conjecture 5.1 of Carpenter, Defant and Kravitz. Their Theorem 1.3 gives an $`\Omega(n^4)`$ lower bound, and Section 5.3 records an $`O(n^5)`$ construction. [Carpenter–Defant–Kravitz, *Sets with few subset sums*, Theorem 1.3 and Section 5.3](https://arxiv.org/html/2605.05498v2#S5.SS3)
 
 The proof uses a long-range inverse theorem for ordinary iterated sumsets. For a finite set $`X`$, we write
 
@@ -110,7 +110,7 @@ The inclusion $`kX\subseteq S-S`$ follows from the strict positivity of these in
 0<c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
 ```
 
-where $`b`$ is from Lemma 2. We prove the lower bound by strong induction on $`n`$. For $`3\le n<200`$, the empty sum gives $`|\operatorname{FS}(A)|\ge1\ge cn^5`$.
+where $`b`$ is from Lemma 2. We prove the lower bound by strong induction on $`n`$. For $`3\le n<200`$, the empty sum gives $`|\mathrm{FS}(A)|\ge1\ge cn^5`$.
 
 Let $`n\ge200`$ and put
 
@@ -119,12 +119,12 @@ h=\lfloor n/2\rfloor,\quad t=\lfloor n/4\rfloor,\quad
 k=\lfloor n/100\rfloor,\quad\eta=40/n.
 ```
 
-Choose any $`h`$ elements as $`B`$ and put $`S=\operatorname{FS}(B)`$. While fewer than $`t`$ elements have been added and an unused $`a\in A\setminus B`$ satisfies $`d_S(a)>\eta|S|`$, adjoin $`a`$ to $`B`$ and replace $`S`$ by $`S\cup(S+a)=\operatorname{FS}(B\cup\{a\})`$.
+Choose any $`h`$ elements as $`B`$ and put $`S=\mathrm{FS}(B)`$. While fewer than $`t`$ elements have been added and an unused $`a\in A\setminus B`$ satisfies $`d_S(a)>\eta|S|`$, adjoin $`a`$ to $`B`$ and replace $`S`$ by $`S\cup(S+a)=\mathrm{FS}(B\cup\{a\})`$.
 
 If $`t`$ elements are added, the induction hypothesis gives
 
 ```math
-|\operatorname{FS}(A)|\ge (1+40/n)^t c h^5\ge cn^5.
+|\mathrm{FS}(A)|\ge (1+40/n)^t c h^5\ge cn^5.
 ```
 
 Indeed $`h\ge n/3`$, $`t\ge n/5`$, and $`\log(1+40/n)\ge100/(3n)`$ for $`n\ge200`$. The multiplier is at least $`e^{20/3}/3^5>1`$.
@@ -132,7 +132,7 @@ Indeed $`h\ge n/3`$, $`t\ge n/5`$, and $`\log(1+40/n)\ge100/(3n)`$ for $`n\ge200
 Otherwise let $`E=A\setminus B`$, $`m=|E|`$, and $`X=E\cup\{0\}`$. Then $`m\ge n/4`$, $`d_S(x)\le\eta|S|`$ for every $`x\in X`$, and $`k\eta\le2/5`$. Also $`2\le k\le m`$ and $`k\ge n/200`$. Applying Lemmas 2 and 3, with $`k^4m\le k^3m^2`$, gives
 
 ```math
-|\operatorname{FS}(A)|\ge |S|
+|\mathrm{FS}(A)|\ge |S|
 \ge\frac35 b k^4m
 \ge\frac{3b}{20\cdot200^4}n^5\ge cn^5.
 ```
@@ -166,8 +166,8 @@ where $`r_x\in\{0,\ldots,p-1\}`$ represents $`x^2\pmod p`$. The determinant of a
 
 ```math
 |\Sigma_j(P_n)|=O(n^4),\qquad
-|\operatorname{FS}(P_n)|=O(n^4),\qquad
-|\operatorname{FS}(A_n)|=O(n^5).
+|\mathrm{FS}(P_n)|=O(n^4),\qquad
+|\mathrm{FS}(A_n)|=O(n^5).
 ```
 
 Together with the lower bounds, this single family achieves $`\Theta_\alpha(n^4)`$ for every fixed-proportion central layer, $`\Theta(n^4)`$ for all planar subset sums, and $`\Theta(n^5)`$ for the lifted subset sums. The optimal constants and extremal configurations remain open.
