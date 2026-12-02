@@ -107,7 +107,7 @@ d_S(x)=|(S+x)\setminus S|=\tfrac12|(S+x)\triangle S|.
 **定理的证明。** 取常数
 
 ```math
-0<c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
+0\lt c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
 ```
 
 其中 $`b`$ 来自引理 2。对 $`n`$ 作强归纳。当 $`3\le n<200`$ 时，空和给出 $`|\mathrm{FS}(A)|\ge1\ge cn^5`$。
@@ -158,8 +158,8 @@ k=\lfloor n/100\rfloor,\quad\eta=40/n.
 取
 
 ```math
-P_n=\{(x,r_x):0\le x<n\},\qquad
-A_n=\{(x,r_x,1):0\le x<n\},
+P_n=\{(x,r_x):0\le x\lt n\},\qquad
+A_n=\{(x,r_x,1):0\le x\lt n\},
 ```
 
 其中 $`r_x\in\{0,\ldots,p-1\}`$ 是 $`x^2\pmod p`$ 的代表。任意三个提升向量的行列式模 $`p`$ 是非零的 Vandermonde 行列式，所以这些向量处于一般位置，平面点也无三点共线。每个平面子集和都是 $`[0,n(n-1)]\times[0,n(p-1)]`$ 中的整点，提升后第三坐标属于 $`\{0,\ldots,n\}`$。于是

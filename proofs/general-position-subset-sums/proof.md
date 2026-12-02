@@ -107,7 +107,7 @@ The inclusion $`kX\subseteq S-S`$ follows from the strict positivity of these in
 **Proof of the theorem.** Choose a constant
 
 ```math
-0<c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
+0\lt c\le\min\left\{200^{-5},\frac{3b}{20\cdot200^4}\right\},
 ```
 
 where $`b`$ is from Lemma 2. We prove the lower bound by strong induction on $`n`$. For $`3\le n<200`$, the empty sum gives $`|\mathrm{FS}(A)|\ge1\ge cn^5`$.
@@ -158,8 +158,8 @@ For matching upper bounds, use Erdős's modular parabola and choose by Bertrand'
 Define
 
 ```math
-P_n=\{(x,r_x):0\le x<n\},\qquad
-A_n=\{(x,r_x,1):0\le x<n\},
+P_n=\{(x,r_x):0\le x\lt n\},\qquad
+A_n=\{(x,r_x,1):0\le x\lt n\},
 ```
 
 where $`r_x\in\{0,\ldots,p-1\}`$ represents $`x^2\pmod p`$. The determinant of any three lifted vectors is a nonzero Vandermonde determinant modulo $`p`$. Thus the lifted vectors are in general position, and the planar points have no three collinear. Every planar subset sum is an integer point in $`[0,n(n-1)]\times[0,n(p-1)]`$, while its lifted third coordinate belongs to $`\{0,\ldots,n\}`$. Consequently
